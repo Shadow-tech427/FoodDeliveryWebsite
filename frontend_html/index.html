@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite - Order Your Favorite Food Online</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <!-- Hero Banner -->
+        <div class="hero-banner">
+            <div class="hero-content">
+                <h1>Order Your Favorite Food Online</h1>
+                <p>Fast delivery to your doorstep</p>
+                <button class="order-now-btn">Order Now</button>
+            </div>
+        </div>
+
+        <!-- Food Categories -->
+        <section class="categories-section">
+            <h2>What's on your mind?</h2>
+            <div class="categories-container" id="categories-container">
+                <!-- Categories will be injected here by JS -->
+            </div>
+        </section>
+
+        <!-- Sorting Options -->
+        <section class="sorting-section">
+            <h2>Restaurants near you</h2>
+            <div class="sort-options">
+                <button class="sort-btn" onclick="sortByRating()">Rating: High to Low</button>
+                <button class="sort-btn" onclick="sortByDeliveryTime()">Fast Delivery</button>
+                <button class="sort-btn" onclick="sortByCost()">Cost: Low to High</button>
+                <button class="sort-btn" onclick="filterByCategory('all')">Show All</button>
+            </div>
+        </section>
+
+        <!-- Restaurant Grid -->
+        <section class="restaurants-section">
+            <div class="restaurants-grid" id="restaurants-grid">
+                <!-- Restaurant cards will be injected here by JS -->
+            </div>
+            <div id="no-results" class="no-results" style="display: none;">
+                <p>No restaurants found for selected category.</p>
+                <button class="clear-filter-btn" onclick="filterByCategory('all')">Show All Restaurants</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

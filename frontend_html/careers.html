@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - QuickBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .static-page-container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 1.25rem;
+        }
+        .career-hero {
+            text-align: center;
+            margin-bottom: 5rem;
+            background-color: var(--quickbite-black);
+            color: white;
+            padding: 5rem 2rem;
+            border-radius: var(--border-radius-md);
+        }
+        .career-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .job-openings h2 {
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+        .job-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .job-card {
+            border: 1px solid #e9e9eb;
+            padding: 2rem;
+            border-radius: var(--border-radius-md);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition-fast);
+        }
+        .job-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--quickbite-orange);
+        }
+        .job-title {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 0.25rem;
+        }
+        .job-meta {
+            color: var(--quickbite-gray);
+            font-size: 0.9rem;
+            display: flex;
+            gap: 1.5rem;
+        }
+        .apply-btn {
+            background: white;
+            color: var(--quickbite-orange);
+            border: 1px solid var(--quickbite-orange);
+            padding: 0.75rem 2rem;
+            font-weight: 700;
+            border-radius: var(--border-radius-sm);
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+        .apply-btn:hover {
+            background-color: var(--quickbite-orange);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <div class="static-page-container">
+            <div class="career-hero">
+                <h1>Help us build the future of convenience.</h1>
+                <p style="font-size: 1.25rem;">We're looking for passionate individuals to join our mission.</p>
+            </div>
+
+            <div class="job-openings">
+                <h2>Current Openings</h2>
+                <div class="job-list">
+                    <div class="job-card">
+                        <div class="job-info">
+                            <h3 class="job-title">Senior Software Engineer (Frontend)</h3>
+                            <p class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Remote / Bangalore</span>
+                                <span><i class="fas fa-briefcase"></i> Full-Time</span>
+                            </p>
+                        </div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+
+                    <div class="job-card">
+                        <div class="job-info">
+                            <h3 class="job-title">Product Manager</h3>
+                            <p class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Bangalore</span>
+                                <span><i class="fas fa-briefcase"></i> Full-Time</span>
+                            </p>
+                        </div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+
+                    <div class="job-card">
+                        <div class="job-info">
+                            <h3 class="job-title">UI/UX Designer</h3>
+                            <p class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Mumbai</span>
+                                <span><i class="fas fa-briefcase"></i> Full-Time</span>
+                            </p>
+                        </div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+
+                    <div class="job-card">
+                        <div class="job-info">
+                            <h3 class="job-title">Backend Engineer (Node.js/Python)</h3>
+                            <p class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Hyderabad</span>
+                                <span><i class="fas fa-briefcase"></i> Full-Time</span>
+                            </p>
+                        </div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

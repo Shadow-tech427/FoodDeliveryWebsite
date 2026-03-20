@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers - QuickBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .offers-container {
+            max-width: var(--container-width);
+            margin: 2rem auto;
+            padding: 0 1.25rem;
+        }
+        .offers-header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e9e9eb;
+            padding-bottom: 1rem;
+        }
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .offer-card {
+            border: 1px solid #e9e9eb;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+        }
+        .offer-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-5px);
+        }
+        .offer-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .offer-details {
+            padding: 1.5rem;
+        }
+        .offer-code {
+            display: inline-block;
+            background: #f1f1f6;
+            padding: 0.5rem 1rem;
+            border: 1px dashed var(--quickbite-orange);
+            color: var(--quickbite-orange);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            border-radius: var(--border-radius-sm);
+        }
+        .offer-title {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+        .offer-description {
+            color: var(--quickbite-gray);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <div class="offers-container">
+            <div class="offers-header">
+                <h1>Offers for you</h1>
+                <p>Explore top deals and offers exclusively for you</p>
+            </div>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&h=300&fit=crop" alt="Offer 1" class="offer-image">
+                    <div class="offer-details">
+                        <div class="offer-code">SWIGGYIT</div>
+                        <h2 class="offer-title">50% OFF up to ₹100</h2>
+                        <p class="offer-description">Use code SWIGGYIT & get 50% off on your first order.</p>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&h=300&fit=crop" alt="Offer 2" class="offer-image">
+                    <div class="offer-details">
+                        <div class="offer-code">JUMBO60</div>
+                        <h2 class="offer-title">Flat ₹125 OFF</h2>
+                        <p class="offer-description">Get flat ₹125 off on orders above ₹499. Valid for all users.</p>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=500&h=300&fit=crop" alt="Offer 3" class="offer-image">
+                    <div class="offer-details">
+                        <div class="offer-code">FREEBIE</div>
+                        <h2 class="offer-title">Free Delivery</h2>
+                        <p class="offer-description">Enjoy unlimited free delivery on orders above ₹199.</p>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=300&fit=crop" alt="Offer 4" class="offer-image">
+                    <div class="offer-details">
+                        <div class="offer-code">ICICIBANK</div>
+                        <h2 class="offer-title">Additional 15% OFF</h2>
+                        <p class="offer-description">Get 15% additional cashback using ICICI Bank Credit Cards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

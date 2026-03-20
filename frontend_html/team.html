@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team - QuickBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .static-page-container {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 0 1.25rem;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        .team-member {
+            text-align: center;
+        }
+        .member-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+        .member-name {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+        .member-role {
+            color: var(--quickbite-orange);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .member-bio {
+            color: var(--quickbite-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .social-links {
+            margin-top: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            font-size: 1.2rem;
+        }
+        .social-link {
+            color: var(--quickbite-black);
+            transition: var(--transition-fast);
+        }
+        .social-link:hover {
+            color: var(--quickbite-orange);
+        }
+        header-text {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        header-text h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <div class="static-page-container">
+            <div class="header-text" style="text-align: center;">
+                <h1>Meet Our Team</h1>
+                <p style="font-size: 1.2rem; color: var(--quickbite-gray);">The passionate people behind QuickBite.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop" alt="CEO" class="member-image">
+                    <h2 class="member-name">Rahul Sharma</h2>
+                    <p class="member-role">Co-Founder & CEO</p>
+                    <p class="member-bio">Building the future of convenience. Previously at McKinsey and IIT Delhi.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop" alt="CTO" class="member-image">
+                    <h2 class="member-name">Sneha Gupta</h2>
+                    <p class="member-role">Co-Founder & CTO</p>
+                    <p class="member-bio">Tech enthusiast and scaling expert. Leading our engineering and product teams.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop" alt="COO" class="member-image">
+                    <h2 class="member-name">Vikram Singh</h2>
+                    <p class="member-role">COO</p>
+                    <p class="member-bio">Operations wizard. Ensuring every delivery is on time, every time.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop" alt="Head of Product" class="member-image">
+                    <h2 class="member-name">Amit Kumar</h2>
+                    <p class="member-role">Head of Product</p>
+                    <p class="member-bio">Passionate about UI/UX and building products that people love to use.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

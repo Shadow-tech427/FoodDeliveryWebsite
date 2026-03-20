@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - QuickBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .cart-container {
+            max-width: var(--container-width);
+            margin: 2rem auto;
+            padding: 0 1.25rem;
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+        .cart-items-section {
+            background-color: var(--quickbite-white);
+            padding: 2rem;
+            border-radius: var(--border-radius-md);
+            box-shadow: var(--shadow-sm);
+        }
+        .order-summary-section {
+            background-color: var(--quickbite-white);
+            padding: 2rem;
+            border-radius: var(--border-radius-md);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 7rem;
+        }
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #e9e9eb;
+        }
+        .cart-item-info {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        .cart-item-image {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: var(--border-radius-sm);
+        }
+        .cart-item-details h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+        .cart-item-price {
+            font-weight: 700;
+            color: var(--quickbite-black);
+        }
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+        .quantity-btn-cart {
+            border: 1px solid #d4d5d9;
+            background: white;
+            color: var(--success-green);
+            padding: 0.25rem 0.75rem;
+            font-weight: 800;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            color: var(--quickbite-gray);
+        }
+        .summary-total {
+            border-top: 2px solid var(--quickbite-black);
+            padding-top: 1rem;
+            margin-top: 1rem;
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: var(--quickbite-black);
+            display: flex;
+            justify-content: space-between;
+        }
+        .checkout-btn {
+            background: var(--success-green);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 1.25rem;
+            font-weight: 800;
+            font-size: 1.1rem;
+            border-radius: var(--border-radius-sm);
+            cursor: pointer;
+            margin-top: 1.5rem;
+            transition: var(--transition-fast);
+        }
+        .checkout-btn:hover {
+            background: #509a3c;
+        }
+        .empty-cart {
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+        .empty-cart-img {
+            width: 300px;
+            margin-bottom: 2rem;
+        }
+        .empty-cart h2 {
+            margin-bottom: 1rem;
+        }
+        .empty-cart-btn {
+            background: var(--quickbite-orange);
+            color: white;
+            text-decoration: none;
+            padding: 1rem 2rem;
+            font-weight: 700;
+            border-radius: 4px;
+            display: inline-block;
+            margin-top: 1.5rem;
+        }
+
+        @media (max-width: 900px) {
+            .cart-container {
+                grid-template-columns: 1fr;
+            }
+            .order-summary-section {
+                position: static;
+                margin-top: 2rem;
+            }
+        }
+        @media (max-width: 600px) {
+            .cart-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            .cart-item-controls {
+                width: 100%;
+                justify-content: space-between;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <div class="cart-container" id="cart-container">
+            <div class="cart-items-section">
+                <h1>Cart</h1>
+                <p id="restaurant-name" style="color: var(--quickbite-gray); margin-bottom: 1.5rem;">Ordering from Burger King</p>
+                <div class="cart-items-list" id="cart-items-list">
+                    <!-- Items will be injected here -->
+                    <div class="cart-item">
+                        <div class="cart-item-info">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200" alt="Item" class="cart-item-image">
+                            <div class="cart-item-details">
+                                <h3>Whopper Jr</h3>
+                                <p class="cart-item-price">₹149</p>
+                            </div>
+                        </div>
+                        <div class="cart-item-controls">
+                            <div class="quantity-selector">
+                                <button class="quantity-btn-cart">-</button>
+                                <span class="quantity">1</span>
+                                <button class="quantity-btn-cart">+</button>
+                            </div>
+                            <div class="item-total" style="font-weight: 700;">₹149</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="add-suggestions" style="margin-top: 2rem; padding-top: 2rem; border-top: 1px dashed #d4d5d9;">
+                    <h3>Any suggestions?</h3>
+                    <textarea placeholder="e.g. No onion / extra spicy" style="width: 100%; height: 80px; border: 1px solid #d4d5d9; border-radius: 4px; padding: 1rem; margin-top: 1rem;"></textarea>
+                </div>
+            </div>
+
+            <aside class="order-summary-section">
+                <h3>Bill Details</h3>
+                <br>
+                <div class="summary-row">
+                    <span>Item Total</span>
+                    <span>₹149</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Fee | 2.5 kms</span>
+                    <span>₹35</span>
+                </div>
+                <div class="summary-row">
+                    <span>GST and Restaurant Charges</span>
+                    <span>₹24.50</span>
+                </div>
+                <div class="summary-total">
+                    <span>TO PAY</span>
+                    <span>₹208.50</span>
+                </div>
+                <button class="checkout-btn" id="proceed-to-pay">PROCEED TO PAY</button>
+            </aside>
+        </div>
+
+        <!-- Empty Cart (Initially Hidden) -->
+        <div class="empty-cart" id="empty-cart" style="display: none;">
+            <img src="https://res.cloudinary.com/quickbite/image/upload/fl_lossy,f_auto,q_auto/2xempty_cart_ybi7by" alt="Empty Cart" class="empty-cart-img">
+            <h2>Your cart is empty</h2>
+            <p>You can go to home page to view more restaurants</p>
+            <a href="index.html" class="empty-cart-btn">SEE RESTAURANTS NEAR YOU</a>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Simple logic to show empty cart if no items
+        function renderCart() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || { items: [], totalItems: 0 };
+            const container = document.getElementById('cart-container');
+            const emptyState = document.getElementById('empty-cart');
+            
+            // For now, let's assume we have a static order for demo
+        }
+        renderCart();
+
+        document.getElementById('proceed-to-pay').addEventListener('click', function() {
+            // Simulate order creation
+            const orderId = 'ORD-' + Math.floor(Math.random() * 1000000);
+            
+            // Redirect to tracking page with orderId
+            window.location.href = `tracking.html?orderId=${orderId}`;
+        });
+    </script>
+</body>
+</html>

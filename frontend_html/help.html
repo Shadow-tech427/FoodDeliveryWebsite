@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support - QuickBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .help-container {
+            max-width: var(--container-width);
+            margin: 2rem auto;
+            padding: 0 1.25rem;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+        }
+        .help-sidebar {
+            background-color: #f1f1f6;
+            padding: 2rem;
+            border-radius: var(--border-radius-md);
+            height: fit-content;
+        }
+        .help-nav {
+            list-style: none;
+        }
+        .help-nav-item {
+            padding: 1rem;
+            cursor: pointer;
+            border-bottom: 1px solid #d4d5d9;
+            font-weight: 600;
+        }
+        .help-nav-item.active {
+            color: var(--quickbite-orange);
+            background: white;
+            border-radius: var(--border-radius-sm);
+        }
+        .help-content {
+            padding: 1rem;
+        }
+        .faq-item {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e9e9eb;
+            padding-bottom: 1rem;
+        }
+        .faq-question {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--quickbite-black);
+        }
+        .faq-answer {
+            color: var(--quickbite-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .contact-support {
+            margin-top: 3rem;
+            background: var(--quickbite-bg);
+            padding: 2rem;
+            border-radius: var(--border-radius-md);
+            text-align: center;
+        }
+        .support-btn {
+            background: var(--quickbite-orange);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-weight: 700;
+            border-radius: var(--border-radius-sm);
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <div class="help-container">
+            <aside class="help-sidebar">
+                <ul class="help-nav">
+                    <li class="help-nav-item active">Partner with us</li>
+                    <li class="help-nav-item">Legal</li>
+                    <li class="help-nav-item">FAQs</li>
+                    <li class="help-nav-item">General issues</li>
+                </ul>
+            </aside>
+            <div class="help-content">
+                <h1>Help & Support</h1>
+                <p>Let's take a step ahead and help you better.</p>
+                <br>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">I want to partner my restaurant with QuickBite</div>
+                        <div class="faq-answer">Send us an email at partner@quickbite.com or call us at +91-000-000-0000. Our representative will get back to you within 24-48 hours.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">What are the mandatory documents needed to list my restaurant?</div>
+                        <div class="faq-answer">FSSAI license, PAN card, GST registration details and Cancelled Cheque.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How can I track my order?</div>
+                        <div class="faq-answer">You can track your order in real-time from the "My Orders" section in your account.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Do you charge for delivery?</div>
+                        <div class="faq-answer">Delivery charges vary based on the distance, order value, and restaurant. You can see the exact delivery charge on the checkout page.</div>
+                    </div>
+                </div>
+
+                <div class="contact-support">
+                    <h3>Still need help?</h3>
+                    <p>Our support team is available 24/7 to assist you.</p>
+                    <button class="support-btn">Chat with us</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

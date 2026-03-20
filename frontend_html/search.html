@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - QuickBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .search-page-container {
+            max-width: 860px;
+            margin: 2rem auto;
+            padding: 0 1.25rem;
+        }
+        .search-input-wrapper {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        .search-page-input {
+            width: 100%;
+            padding: 1rem 3rem 1rem 1.5rem;
+            border: 1px solid #d4d5d9;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            outline: none;
+        }
+        .search-page-icon {
+            position: absolute;
+            right: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--quickbite-gray);
+            font-size: 1.2rem;
+        }
+        .search-results-info {
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            color: var(--quickbite-black);
+        }
+        .popular-cuisines {
+            margin-top: 3rem;
+        }
+        .cuisines-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .cuisine-item {
+            text-align: center;
+            cursor: pointer;
+        }
+        .cuisine-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 0.5rem;
+            transition: transform 0.2s;
+        }
+        .cuisine-item:hover .cuisine-img {
+            transform: scale(1.1);
+        }
+        .search-restaurants-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        @media (max-width: 600px) {
+            .search-restaurants-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header-placeholder"></header>
+
+    <main id="main-content">
+        <div class="search-page-container">
+            <div class="search-input-wrapper">
+                <input type="text" class="search-page-input" id="search-page-input" placeholder="Search for restaurants and food">
+                <i class="fas fa-search search-page-icon"></i>
+            </div>
+
+            <div id="search-results-container">
+                <div id="results-info" class="search-results-info" style="display: none;"></div>
+                <div class="search-restaurants-grid" id="search-restaurants-grid">
+                    <!-- Search results will be injected here -->
+                </div>
+
+                <div id="no-search-results" style="display: none; text-align: center; padding: 3rem 0;">
+                    <p style="font-size: 1.2rem; color: var(--quickbite-gray);">No results found for your search.</p>
+                </div>
+
+                <div id="popular-cuisines" class="popular-cuisines">
+                    <h3>Popular Cuisines</h3>
+                    <div class="cuisines-grid">
+                        <div class="cuisine-item" onclick="performSearch('Pizza')">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=100&h=100&fit=crop" class="cuisine-img">
+                            <p>Pizza</p>
+                        </div>
+                        <div class="cuisine-item" onclick="performSearch('Burger')">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=100&h=100&fit=crop" class="cuisine-img">
+                            <p>Burger</p>
+                        </div>
+                        <div class="cuisine-item" onclick="performSearch('Chinese')">
+                            <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?w=100&h=100&fit=crop" class="cuisine-img">
+                            <p>Chinese</p>
+                        </div>
+                        <div class="cuisine-item" onclick="performSearch('Biryani')">
+                            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=100&h=100&fit=crop" class="cuisine-img">
+                            <p>Biryani</p>
+                        </div>
+                        <div class="cuisine-item" onclick="performSearch('Desserts')">
+                            <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=100&h=100&fit=crop" class="cuisine-img">
+                            <p>Desserts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>
